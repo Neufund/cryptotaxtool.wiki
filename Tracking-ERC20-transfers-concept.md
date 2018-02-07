@@ -1,3 +1,4 @@
-- When going through transactions of wallet look for transactions to contract address.
-- If that kind of transaction is detected you use [decoder](https://github.com/Neufund/smart-contract-watch/blob/master/src/decoder.js) we wrote on it's input (you need to provide ABI for it). 
-- If method called is `transfer` then its ERC-20 token transfer
+- We need address of contract.
+- We scan all transactions for this contracts.
+- For success transactions with input we use [decoder](https://github.com/Neufund/smart-contract-watch/blob/master/src/decoder.js) we have to provide ABI for ERC-20 token.
+- If method called is `transfer` then its ERC-20 token transfer and we take sender, to and amount.

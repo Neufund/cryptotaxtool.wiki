@@ -10,8 +10,8 @@ Fields:
 - receiver
 - receiver currency
 - receiver amount
-- fee
 - fee currency
+- fee amount
 - sender amount in euro
 - fee in euro
 - transaction type [local|expense|deposit]
